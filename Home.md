@@ -20,4 +20,4 @@ Because of the indeterminate nature of Cluster Analysis, methods of cluster eval
 
 Some evaluation methods
  
- - [Davies-Bouldin Index](../DaviesBouldinIndex)
+ - [Davies-Bouldin Index](DaviesBouldinIndex)
