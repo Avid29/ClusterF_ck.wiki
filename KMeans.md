@@ -2,7 +2,7 @@
 
 K-Means is a centroid-based cluster analysis algorithm. K-Means works by defining an initial set of arbitrary clusters then shifting points between them until convergence. The number of clusters is the argument, `k`. When shifting points, K-Means will shift every point so that it is in the nearest cluster. Once every point is in its nearest cluster, the points have reached convergence. Something to note is that the centroid of the cluster will change as points are added or removed, which is why multiple iterations are required.
 
-## Sample Use
+## Sample Usage
 The code below will use KMeans to cluster the points `{0, 1, 8, 10, 12, 22, 24}` where `k = 3`.
 
 ```cs
