@@ -8,7 +8,7 @@ Cluster analysis can be done in many different ways, each with their own strengt
 
 Some clustering algorithms
 
- - [KMeans](../KMeans)
+ - [K-Means](../K-Means)
  - [MeanShift](../MeanShift)
  - [DBSCAN](../DBSCAN)
 
