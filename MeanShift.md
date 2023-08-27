@@ -2,7 +2,7 @@
 
 MeanShift is a centroid-based cluster analysis algorithm. MeanShift works by adjusting each point towards a convergence point by taking influence from the set of points. This influence is determined by a kernel, which defines the falloff of influence from any point based on its distance. The influencing points do **not** shift. These influencing points are referred to as the field. The convergence point is mathematically defined as the nearest local maxima given a graph of the sum of each kernel around the points in the field. MeanShift is calculating these local maxima.
 
-## Sample Use
+## Sample Usage
 The code below will use MeanShift to cluster the points `{0, 1, 8, 10, 12, 22, 24}` with a uniform kernel with a window size of `2`.
 
 ```cs
