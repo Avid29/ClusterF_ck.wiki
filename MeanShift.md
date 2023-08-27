@@ -7,6 +7,7 @@ The code below will use MeanShift to cluster the points `{0, 1, 8, 10, 12, 22, 2
 
 ```cs
 using ClusterF_ck.Shapes;
+using ClusterF_ck.Kernels;
 
 // Make an alias "MS" for the static class MeanShift, which contains the MeanShift clustering methods.
 using MS = ClusterF_ck.MeanShift.MeanShift;
@@ -19,3 +20,5 @@ MeanShiftCluster<double>[] clusters = MS.Cluster<double, DoubleShape>(points, ke
 The value of `clusters` will be 3 clusters with centroids `{0.5, 10, 23}` and weights `{2, 3, 2}` indicating how many points make that cluster. The currently implementation will not track which points make up those cluster.
 
 The namespace `ClusterF_ck.Shapes` is included because it contains a collection of `ISpace<T>` implementations that can be used to compare points. Currently, it only contains definitions of Euclidean space for `float`, `double`, `Vector2`, `Vector3`, and `Vector4`. If you want to cluster over a different type or in a Non-Euclidean space, you can always define your own `ISpace<T>`.
+
+The namespace `ClusterF_ck.Kernel` is included because it contains a collection of `IKernel` implementations that can be used to adjust a value according to a distribution. Currently, it contains a `UniformKernel`, `Linear Kernel`, and `GuassianKernel`.
