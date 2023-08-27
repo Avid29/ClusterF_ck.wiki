@@ -12,7 +12,7 @@ Some clustering algorithms
  - [MeanShift](MeanShift)
  - [DBSCAN](DBSCAN)
 
-[Exhaustive List](ClusteringAlgorithms-List)
+[Exhaustive List](ClusteringAlgorithmsList)
 
 ## Evaluation
 
