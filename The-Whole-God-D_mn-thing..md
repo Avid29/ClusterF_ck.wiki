@@ -4,7 +4,9 @@ In this wiki page I will explain the whole god d_mn thing.
 
 ## What is cluster analysis and why should I give a sh_t?
 
-Cluster analysis is the process of grouping objects by similarities. "But what makes two object similar", I hear you ask. Ah, I respond. That's the b_tch of it, there's no single answer that always works. At least not that anybody has found yet <sub>(If you have any ideas hit me up)</sub>. Instead, you're going to have to think about your problem, consider what properties you care about, quantify them, and select an algorithm that serves your purpose best. I'm so sorry.
+Cluster analysis is the process of grouping objects by similarities. "But what makes two object similar", I hear you ask. Ah, I respond. That's the b_tch of it, there's no single answer that always works. At least not that anybody has found yet <sub>(If you have any ideas hit me up)</sub>. Instead, you're going to have to think about your problem, consider what properties you care about, quantify them, and select an algorithm that serves your purpose best. I'm so sorry. 
+
+In my opinion, cluster analysis libraries are about to become extremely popular because of Machine Learning. A fundamental component of ML is grouping similar nodes/memories and determining what makes a node/memory similar to another. That's Cluster Analysis, baby. The year is 2023 <sub>(as of writing)</sub>. Everyone and their grandma is solving every problem with ML/LLMs (large language models), whether or not they should be. Given that, the very least they can do is have someone else do their clustering for them. You wouldn't write your own sorting, would you? You suck at sorting. And what is cluster analysis if not sorting with extra steps. Sorting in N-dimensions, then grouping the sorted objects. That sounds hard. Let me do it for you.
 
 ## I'm still confused. How do the algorithms serve different purposes?
 
@@ -17,8 +19,11 @@ There are 4 main different types of algorithms.
 - Hierarchical
 - Grid Based
 
-Clustering Algorithms generally fit into these categories. <sub>Please don't get made when they don't (because they often won't)</sub>
+Clustering Algorithms generally fit into these categories and which category it belongs to influences how it treats these similarities. That said, please don't get mad when they don't fit into a precise category. They often won't.
 
 ### Centroid Based
 
 Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid.
+
+In the image below the diamonds indicate points and the circles indicate centroids. Most clustering <br/>
+![Centroid Clusters](https://github.com/Avid29/ClusterF_ck/assets/9384045/7024f0af-bb49-467f-bf83-63375dacf76a)
