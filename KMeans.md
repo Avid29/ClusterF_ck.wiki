@@ -19,3 +19,5 @@ KMeansCluster<double, DoubleShape>[] clusters = KM.Cluster<double, DoubleShape>(
 The value of `clusters` will be 3 clusters containing the points `{0, 1}`, `{8, 10, 12}`, and `{22, 24}`. 
 
 The namespace `ClusterF_ck.Shapes` is included because it contains a collection of `ISpace<T>` implementations that can be used to compare points. Currently, it only contains definitions of Euclidean space for `float`, `double`, `Vector2`, `Vector3`, and `Vector4`. If you want to cluster over a different type or in a Non-Euclidean space, you can always define your own `ISpace<T>`.
+
+<sub>[Read more about Spaces](Spaces)</sub> 
