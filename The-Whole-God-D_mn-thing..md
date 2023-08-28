@@ -19,11 +19,11 @@ There are 4 main different types of algorithms.
 - Hierarchical
 - Grid Based
 
-Clustering Algorithms generally fit into these categories and which category it belongs to influences how it treats these similarities. That said, please don't get mad when they don't fit into a precise category. They often won't.
+Clustering Algorithms generally fit into these categories and which category an algorithm belongs to influences how it treats these similarities. That said, please don't get mad when they don't fit into a precise category. They often won't.
 
 ### Centroid Based
 
 Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid.
 
-In the image below the diamonds indicate points and the circles indicate centroids. Most clustering <br/>
-![Centroid Clusters](https://github.com/Avid29/ClusterF_ck/assets/9384045/7024f0af-bb49-467f-bf83-63375dacf76a)
+In the image below the diamonds indicate points and the circles indicate centroids. The white barriers show the cut offs between the areas of each cluster, then said area is filled with that cluster's color.<br/>
+<img width="512" alt="Centroid Clusters" src="https://github.com/Avid29/ClusterF_ck/assets/9384045/12ea71f8-4b5c-4ea3-bc2c-4e791a3e4555">
