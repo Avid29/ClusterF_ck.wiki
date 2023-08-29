@@ -25,9 +25,6 @@ Clustering Algorithms generally fit into these categories and which category an 
 
 Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid.
 
-In the image below the diamonds indicate points and the circles indicate centroids. The white barriers show the cut offs between the areas of each cluster, then said area is filled with that cluster's color.<br/>
-<img width="512" alt="Centroid Clusters" src="https://github.com/Avid29/ClusterF_ck/assets/9384045/12ea71f8-4b5c-4ea3-bc2c-4e791a3e4555">
-
 ### Density Based
 
 ### Grid Based
@@ -48,6 +45,14 @@ Now get ready for a roller coaster.
 
 Let's assume we're in Euclidean space. In Euclidean space the centroid can be calculated by taking the average of each point, handling each dimension separately.
 
+The N-dimensional formula:
+
+```math
+C_{n} = \frac{1}{m} \sum_{i=0}^{m} n_{i}
+```
+
+And an example in layman's terms:
+
 ```
 2D Euclidean Centroid calculation example
 
@@ -62,7 +67,16 @@ Centroid Y = (8 + 5 + 2)/3
 Centroid   = (3,5)
 ```
 
-Back tracking a bit, in Euclidean space the distance between points can be found using Pythagorean Distance.
+Back tracking a bit, in Euclidean space the distance between points can be found using Euclidean Distance (A.K.A. Pythagorean Distance)
+
+The N-dimensional formula:
+
+```math
+\left\|p-q\right\| = \sqrt{(p_{1} - q_{1})^{2} + (p_{2} - q_{2})^{2} + \cdots + (p_{n} - q_{n})^{2}}
+```
+
+
+And again, an example in layman's terms:
 
 ```
 2D Euclidean Distance calculation example
@@ -75,18 +89,36 @@ B = (2,9)
 
 ||A-B|| = sqrt(6^2 + (-8)^2)
         = sqrt(36 + 64)
-        = sqrt(100)
         = 10
 ```
 
 ### Non-Euclidean space
 
-Now you think 
+Now the sh_t hits the fan.
+
+In Non-Euclidean spaces the Centroid of a set of points can be calculated, but not necessarily with the formula above.
+
+One example of these contrarian bastards is the Hue Saturation Value (HSV) Color Space.
+
+HSV Cone <br/>
+<img width="128" src="https://github.com/Avid29/ClusterF_ck/assets/9384045/a14948dd-18b6-4f6d-b567-f5b131b5c233"/>
+
+In HSV, the value of the color red is ![hsv(0°,1,1)](https://placehold.co/15x15/ff0000/ff0000.png) `hsv(0°,1,1)` and the color cyan is ![hsv(180°,1,1)](https://placehold.co/15x15/00ffff/00ffff.png) `hsv(180°,1,1)`. So following the Euclidean centroid formula you get this ![hsv(90°,1,1)](https://placehold.co/15x15/80ff00/80ff00.png) `hsv(90°,1,1)`, which is entirely incorrect. This happens because the hue determines the rotation around the circular top of the cone. If you naively average that value, you'll go around the arc pumping into all kinds of vibrant and irrelevant colors in your quest to find the centroid of two colors.
+
+Instead, the proper centroid would be ![hsv(0°,0,1)](https://placehold.co/15x15/ffffff/ffffff.png) `hsv(0°,0,1)`, which is located between Red and Cyan on the HSV Cone. 
+
+#### What a pain. Why do I want this?
+
+Sometimes the most accurate results do not lie in Euclidean space.
+
+For example, in this case, HSV is more accurate than RGB! In RGB, Red is ![rgb(255,0,0)](https://placehold.co/15x15/ff0000/ff0000.png) `rgb(255,0,0)` and Cyan is ![rgb(0,255,255)](https://placehold.co/15x15/00ffff/00ffff.png) `rgb(0,255,255)`. Therefore their centroid is ![rgb(128,128,128)](https://placehold.co/15x15/808080/808080.png) `rgb(128,128,128)`, which is missing that bright value shared by both of Red and Cyan. HSV caught it though.
 
 ### Metric Space
 
-So, is it possible to calculate the centroid? 
+In metric space, it is no longer guaranteed that centroids can be calculated. In fact, it's no longer guaranteed that a point as an absolute position. The only property 
+
 
 ## I don't like this. Can I just use a library?
 
 My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/wiki/ClusteringAlgorithmsList#known-missing-algorithms)</sup>. ClusterF_ck is also bug free!<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/issues?q=is%3Aopen+is%3Aissue+label%3Abug)</sup>, so that's good.
+
