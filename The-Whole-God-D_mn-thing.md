@@ -12,7 +12,7 @@ In my opinion, cluster analysis libraries are about to become extremely popular 
 
 Of course you are. That's okay, I can keep talking.
 
-There are 4 main types of algorithms.
+There are 4 main types of clustering algorithms.
 
 - Centroid Based
 - Density Based
