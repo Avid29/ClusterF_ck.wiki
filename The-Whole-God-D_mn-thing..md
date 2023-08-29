@@ -38,9 +38,43 @@ In the image below the diamonds indicate points and the circles indicate centroi
 
 Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster has they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
 
-## How do I calculate the centroid? (Space!!!)
+## How do I calculate the centroid, is that even possible? (Space!!!)
 
-You probably didn't actually ask this one, because you made a very reasonable assumption. You assumed that space is Euclidean. Quick refresher, in Euclidean space the distance between two points can be calculated using the Pythagorean distance formula. In 
+You probably didn't actually ask this one, because you made a very reasonable assumption. You assumed that space is Euclidean. Quick refresher, in Euclidean space the distance between two points can be calculated using the Pythagorean distance formula. As a result, in Euclidean space the centroid can be calculated by taking the average of each point, handling each dimension separately <sub>(see below)</sub>. 
+
+```
+2D Euclidean Centroid calculation example
+
+Points: {(4,8), (2,5), (3,2)}
+
+Centroid X = (4 + 2 + 3)/3
+           = 3
+
+Centroid Y = (8 + 5 + 2)/3
+           = 5
+
+Centroid   = (3,5)
+```
+
+Back tracking a bit, here's a distance formula sample. For verbosity.
+
+```
+3D Euclidean Distance calculation example
+
+A = (8,1)
+B = (2,9)
+
+  A-B   = (8-2, 1-9)
+        = (6,-8)
+
+||A-B|| = sqrt(6^2 + (-8)^2)
+        = sqrt(36 + 64)
+        = sqrt(100)
+        = 10
+```
+### Non-Euclidean space
+
+
 
 
 ## I don't like this. Can I just use a library?
