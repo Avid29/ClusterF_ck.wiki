@@ -1,4 +1,4 @@
-# The Whole God D_mn thing.
+# The Whole God D_mn thing
 
 In this wiki page I will explain the whole god d_mn thing.
 
