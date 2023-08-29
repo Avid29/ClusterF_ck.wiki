@@ -14,8 +14,8 @@
 
 | Name                                         | Type           |
 |----------------------------------------------|----------------|
-| [MeanShift++](MeanShift++)                   | Centroid Based |
 | [STING](STING)                               | Grid Based     |
 | [CLIQUE](CLIQUE)                             | Grid Based     |
 | [OPTICS](OPTICS)                             | Density Based  |
 | [BIRCH](BIRCH)                               | Hierarchical   |
+| [MeanShift++](MeanShift++)                   | Centroid Based |
