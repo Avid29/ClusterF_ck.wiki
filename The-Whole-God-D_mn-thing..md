@@ -40,4 +40,4 @@ Distribution Based clusters have a centroid, and then have a kernel/distribution
 
 ## I don't like this. Can I just use a library?
 
-My friend, you have come to the right place.
+My friend, you have come to the right place. ClusterF_ck has it all<sup>[citation needed]</sup>.
