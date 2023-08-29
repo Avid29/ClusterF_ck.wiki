@@ -27,3 +27,17 @@ Points grouped by a centroid-based clustering algorithm are a similar distance f
 
 In the image below the diamonds indicate points and the circles indicate centroids. The white barriers show the cut offs between the areas of each cluster, then said area is filled with that cluster's color.<br/>
 <img width="512" alt="Centroid Clusters" src="https://github.com/Avid29/ClusterF_ck/assets/9384045/12ea71f8-4b5c-4ea3-bc2c-4e791a3e4555">
+
+### Density Based
+
+### Grid Based
+
+### Hierarchical
+
+### Distribution Based Clustering <sub>(The 5th one that I lied to you about)</sub>
+
+Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster has they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
+
+## I don't like this. Can I just use a library?
+
+My friend, you have come to the right place.
