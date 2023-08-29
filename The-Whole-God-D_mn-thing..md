@@ -40,7 +40,13 @@ Distribution Based clusters have a centroid, and then have a kernel/distribution
 
 ## How do I calculate the centroid, is that even possible? (Space!!!)
 
-You probably didn't actually ask this one, because you made a very reasonable assumption. You assumed that space is Euclidean. Quick refresher, in Euclidean space the distance between two points can be calculated using the Pythagorean distance formula. As a result, in Euclidean space the centroid can be calculated by taking the average of each point, handling each dimension separately <sub>(see below)</sub>. 
+The answer to both is: "It depends".
+
+Now get ready for a roller coaster.
+
+### Euclidean Space
+
+Let's assume we're in Euclidean space. In Euclidean space the centroid can be calculated by taking the average of each point, handling each dimension separately.
 
 ```
 2D Euclidean Centroid calculation example
@@ -56,10 +62,10 @@ Centroid Y = (8 + 5 + 2)/3
 Centroid   = (3,5)
 ```
 
-Back tracking a bit, here's a distance formula sample. For verbosity.
+Back tracking a bit, in Euclidean space the distance between points can be found using Pythagorean Distance.
 
 ```
-3D Euclidean Distance calculation example
+2D Euclidean Distance calculation example
 
 A = (8,1)
 B = (2,9)
@@ -72,10 +78,14 @@ B = (2,9)
         = sqrt(100)
         = 10
 ```
+
 ### Non-Euclidean space
 
+Now you think 
 
+### Metric Space
 
+So, is it possible to calculate the centroid? 
 
 ## I don't like this. Can I just use a library?
 
