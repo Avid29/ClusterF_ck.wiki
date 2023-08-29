@@ -35,7 +35,7 @@ Points grouped by a centroid-based clustering algorithm are a similar distance f
 
 Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster has they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
 
-## How do I calculate the centroid, is that even possible? (Space!!!)
+## How do I calculate the centroid, is that even possible?
 
 The answer to both is: "It depends".
 
