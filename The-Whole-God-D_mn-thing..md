@@ -45,4 +45,4 @@ You probably didn't actually ask this one, because you made a very reasonable as
 
 ## I don't like this. Can I just use a library?
 
-My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/wiki/ClusteringAlgorithmsList#known-missing-algorithms)</sup>.
+My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/wiki/ClusteringAlgorithmsList#known-missing-algorithms)</sup>. ClusterF_ck is also bug free!<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/issues?q=is%3Aopen+is%3Aissue+label%3Abug)</sup>, so that's good.
