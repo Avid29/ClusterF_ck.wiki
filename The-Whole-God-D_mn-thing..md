@@ -38,6 +38,11 @@ In the image below the diamonds indicate points and the circles indicate centroi
 
 Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster has they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
 
+## How do I calculate the centroid? (Space!!!)
+
+You probably didn't actually ask this one, because you made a very reasonable assumption. You assumed that space is Euclidean. Quick refresher, in Euclidean space the distance between two points can be calculated using the Pythagorean distance formula. In 
+
+
 ## I don't like this. Can I just use a library?
 
-My friend, you have come to the right place. ClusterF_ck has it all<sup>[citation needed]</sup>.
+My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/wiki/ClusteringAlgorithmsList#known-missing-algorithms)</sup>.
