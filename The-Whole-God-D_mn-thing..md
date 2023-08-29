@@ -37,9 +37,7 @@ Distribution Based clusters have a centroid, and then have a kernel/distribution
 
 ## How do I calculate the centroid, is that even possible?
 
-The answer to both is: "It depends".
-
-Now get ready for a roller coaster.
+The answer to both is: "It depends. Now get ready for a roller coaster."
 
 ### Euclidean Space
 
