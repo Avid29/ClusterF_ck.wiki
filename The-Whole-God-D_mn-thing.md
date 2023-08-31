@@ -27,15 +27,24 @@ Points grouped by a centroid-based clustering algorithm are a similar distance f
 
 ### Density Based
 
-Density based clustering determines clusters by comparing the density of points, 
+Density based clustering determines clusters based on the density of points in a region. The big flaw of density-based methods is that they expect some clear drop in density to define the end of a cluster. One situation does not allow is overlapping clustering. <sub>Overlapping clusters are the devils spawn, but they are also, unfortunately, real.</sub> Density based clustering can also result in extremely abstract looking shapes. Therefore the bounds of these clusters are often hard to define, especially compared to the convex polygons or Voronoi diagrams of centroid based.
 
 ### Grid Based
 
+Grid based clustering has the most easily defined bounds, but also suffers the most from the Arbitrary Bullsh_t factor (ABSF). Grid based clustering depends on splitting the points into cells following a grid pattern. Here's a 1D example:
+```
+0 1 2|3 4 5|6 7 8|9
+```
+
+Here the numbers `{0,1,2,3,4,5,6,7,8,9}` have formed the clusters `{{0,1,2},{3,4,5},{6,7,8},{9}}`. This does effectively splits the points, and the similarity between 0 and 1 is appropriate, but difference between 2 and 3 is equivalent. Furtherly tragic, 0 and 2 are less similar than 2 and 3, but the clusters didn't land that way. 
+
 ### Hierarchical
+
+Hierarchical clustering creates a hierarchy where the bottom levels are smaller and likely more dense clusters, then those layers build to the top until there's likely a layer containing all clusters below. This can be used to reduce the ABSF, because you can use the cluster above or below the current layer of hierarchy if the clusters in that layer are more similar than other high-level clusters. The word "similar" is carrying a lot of weight here, but it will be described in greater detail when get to cluster evaluation.
 
 ### Distribution Based Clustering <sub>(The 5th one that I lied to you about)</sub>
 
-Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster has they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
+Distribution Based clusters have a centroid, and then have a kernel/distribution around them describing the likely density of points belonging to that cluster as they get further from the centroid. Some will say this constitutes another category. That's cool. But, in my opinion this is a sub-category of centroid based clustering that takes little sparkles of inspiration from density based clustering, and this is my wiki. So it will not be joining the big 4.
 
 ## How do I calculate the centroid, is that even possible?
 
