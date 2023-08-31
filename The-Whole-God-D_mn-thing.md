@@ -137,6 +137,37 @@ Hopefully, with ease. All clustering algorithms share a very similar interface, 
 
 - `ICentroidCluster<T>`
 - `IPointsCluster<T>`
-- `IWeightedCluster<T>`
+- `IWeightedCluster`
 
+#### `ICentroidCluster<T>`
 
+Adds a property `Centroid` representing the centroid of the cluster.
+
+```cs
+/// <summary>
+/// Gets the center point of all points in the <see cref="ICentroidCluster{T}"/>.
+/// </summary>
+T? Centroid { get; }
+```
+
+#### `IPointsCluster<T>`
+
+Adds a property `Points` containing all points in the cluster.
+
+```cs
+/// <summary>
+/// Gets an <see cref="IReadOnlyCollection{T}"/> of points in the cluster.
+/// </summary>
+IReadOnlyCollection<T> Points { get; }
+```
+
+#### `IWeightedCluster`
+
+Adds a property `Weight` 
+
+```cs
+/// <summary>
+/// Gets the weight of the cluster.
+/// </summary>
+double Weight { get; }
+```
