@@ -161,8 +161,6 @@ using ClusterF_ck.<Algo>;
 
 First let's talk about the base class `Cluster<T>`, which is either returned as a `List<Cluster<T>>` or `Cluster<T>[]` from every ClusterF_ck implemented method. `T` is the type of the points clustered. In addition to a base abstract class, there are 3 different interfaces that an algorithm's clusters may implement.
 
-
-
 - `ICentroidCluster<T>`
 - `IPointsCluster<T>`
 - `IWeightedCluster`
@@ -198,4 +196,21 @@ Adds a property `Weight`, which represents the collective weight of points in th
 /// Gets the weight of the cluster.
 /// </summary>
 double Weight { get; }
+```
+
+### Enough abstractions. Let's get down to brass tax.
+
+#### K-Means
+
+Here's a sample of how to run K-Means clustering on the points `{0, 1, 8, 10, 12, 22, 24}`.
+
+```cs
+using ClusterF_ck.Spaces;
+
+// Make an alias "KM" for the static class KMeans, which contains the KMeans clustering methods.
+using KM = ClusterF_ck.KMeans.KMeans;
+
+int k = 3;
+double[] points = new double[] {0, 1, 8, 10, 12, 22, 24};
+KMeansCluster<double, DoubleShape>[] clusters = KM.Cluster<double, DoubleShape>(points, k);
 ```
