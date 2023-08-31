@@ -124,8 +124,7 @@ For example, in this case, HSV is more accurate than RGB! In RGB, Red is ![rgb(2
 
 ### Metric Space
 
-In metric space, it is no longer guaranteed that centroids can be calculated. In fact, it's no longer guaranteed that a point as an absolute position. The only property 
-
+In metric space, it is no longer guaranteed that centroids can be calculated. The only property metric space defines is the distance between a set of points. This space isn't n-dimensional, it's non-dimensional! This is because points in metric space do not have a position. If you think this is confusing, you're actually wrong. Yup. You're a smart cookie, and you know graph theory. Every single graph you've ever looked at is just a definition of a metric space. If the graph was weighted, the weight of each edge is the distance between the points. If the graph was unweighted, the weight was one.
 
 ## I don't like this. Can I just use a library?
 
