@@ -132,7 +132,36 @@ My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citati
 
 ### Okay, but how do I use it?
 
-Hopefully, with ease. All clustering algorithms share a very similar interface, starting with a base `Cluster<T>` result class, `T` being the type of the points clustered. In addition to a base abstract class, there are 3 different interfaces that an algorithm's clusters may implement.
+Hopefully, with ease. All clustering algorithms share a very similar interface. 
+
+```cs
+
+// Replace <Algo> with the name of the algorithm you want to use
+using ClusterF_ck.<Algo>;
+
+// Replace <Algo> with the name of the algorithm you want to use
+// T:
+//    The type of your points.
+//
+// TSpace:
+//    An implementation of one or more ISpace<T> interfaces, as required by the method.
+//
+// points:
+//    The collection of points to cluster.
+//
+// ...:
+//    Any arguments specific to that clustering method.
+//
+// space:
+//    If your space depends on a graph, matrix, or any other instance of an object that is passed in here.
+//    Otherwise, a default instance of the TSpace type will be created so the instance methods can be accessed.
+// 
+<Algo>.Cluster<T, TSpace>(points, ..., TSpace space = default);
+```
+
+First let's talk about the base class `Cluster<T>`, which is either returned as a `List<Cluster<T>>` or `Cluster<T>[]` from every ClusterF_ck implemented method. `T` is the type of the points clustered. In addition to a base abstract class, there are 3 different interfaces that an algorithm's clusters may implement.
+
+
 
 - `ICentroidCluster<T>`
 - `IPointsCluster<T>`
