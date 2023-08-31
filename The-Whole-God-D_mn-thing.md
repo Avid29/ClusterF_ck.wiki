@@ -4,7 +4,7 @@ In this wiki page I will explain the whole god d_mn thing.
 
 ## What is cluster analysis and why should I give a sh_t?
 
-Cluster analysis is the process of grouping objects by similarities. "But what makes two object similar", I hear you ask. Ah, I respond. That's the b_tch of it, there's no single answer that always works. At least not that anybody has found yet <sub>(If you have any ideas hit me up)</sub>. Instead, you're going to have to think about your problem, consider what properties you care about, quantify them, and select an algorithm that serves your purpose best. I'm so sorry. 
+Cluster analysis is the process of grouping objects by similarities. "But what makes two object similar", I hear you ask. Ah, I respond. That's the b_tch of it, there's no single answer that always works. At least not that anybody has found yet <sub>(If you have any ideas hit me up)</sub>. Instead, you're going to have to think about your problem, consider what properties you care about, quantify them, and select an algorithm that serves your purpose best. I'm so sorry.
 
 In my opinion, cluster analysis libraries are about to become extremely popular because of Machine Learning. A fundamental component of ML is grouping similar nodes/memories and determining what makes a node/memory similar to another. That's Cluster Analysis, baby. The year is 2023 <sub>(as of writing)</sub>. Everyone and their grandma is solving every problem with ML/LLMs (Large Language Models), whether or not they should be. Given that, the very least they can do is have someone else do their clustering for them. You wouldn't write your own sorting, would you? You suck at sorting. And what is cluster analysis if not sorting with extra steps. Sorting in N-dimensions, then grouping the sorted objects. That sounds hard. Let me do it for you. <br/><sub>(If anything goes wrong let me know so I can fix it. Hell, I'll even throw in a full refund)</sub>.
 
@@ -23,7 +23,7 @@ Clustering Algorithms generally fit into these categories and which category an 
 
 ### Centroid Based
 
-Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid. The resulting clusters form a Voronoi diagram, which looks pretty cool unless you have trypophobia. In other words, the clusters form a puzzle of convex polygons, which means the bounds of a cluster can be easily defined.
+Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid. The resulting clusters form a Voronoi diagram, which looks pretty cool unless you have trypophobia. In other words, the clusters form a puzzle of convex polygons, which means the bounds of a cluster can be easily defined. There's a big problem though. Centroid based clusters will always be convex polygons, even if the data says otherwise. This is bad.
 
 ### Density Based
 
@@ -130,4 +130,13 @@ In metric space, it is no longer guaranteed that centroids can be calculated. In
 ## I don't like this. Can I just use a library?
 
 My friend, you have come to the right place. ClusterF_ck has it all<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/wiki/ClusteringAlgorithmsList#known-missing-algorithms)</sup>. ClusterF_ck is also bug free!<sup>[[citation needed]](https://github.com/Avid29/ClusterF_ck/issues?q=is%3Aopen+is%3Aissue+label%3Abug)</sup>, so that's good.
+
+### Okay, but how do I use it?
+
+Hopefully, with ease. All clustering algorithms share a very similar interface, starting with a base `Cluster<T>` result class, `T` being the type of the points clustered. In addition to a base abstract class, there are 3 different interfaces that an algorithm's clusters may implement.
+
+- `ICentroidCluster<T>`
+- `IPointsCluster<T>`
+- `IWeightedCluster<T>`
+
 
