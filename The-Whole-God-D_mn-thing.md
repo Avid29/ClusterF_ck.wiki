@@ -36,7 +36,7 @@ Grid based clustering has the most easily defined bounds, but also suffers the m
 0 1 2|3 4 5|6 7 8|9
 ```
 
-Here the numbers `{0,1,2,3,4,5,6,7,8,9}` have formed the clusters `{{0,1,2},{3,4,5},{6,7,8},{9}}`. This does effectively splits the points, and the similarity between 0 and 1 is appropriate, but difference between 2 and 3 is equivalent. Furtherly tragic, 0 and 2 are less similar than 2 and 3, but the clusters didn't land that way. 
+Here the numbers `{0,1,2,3,4,5,6,7,8,9}` have formed the clusters `{{0,1,2},{3,4,5},{6,7,8},{9}}`. This does effectively splits the points, and the similarity between 0 and 1 is appropriate, but the difference between 2 and 3 is equivalent. Furtherly tragic, 0 and 2 are less similar than 2 and 3, but the clusters didn't land that way. 
 
 ### Hierarchical
 
