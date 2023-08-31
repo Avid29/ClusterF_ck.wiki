@@ -163,7 +163,7 @@ IReadOnlyCollection<T> Points { get; }
 
 #### `IWeightedCluster`
 
-Adds a property `Weight` 
+Adds a property `Weight`, which represents the collective weight of points in the cluster for weighted algorithms.
 
 ```cs
 /// <summary>
