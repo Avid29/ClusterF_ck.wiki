@@ -232,7 +232,7 @@ Internal evaluation uses only the data that was clustered and the resulting clus
 
 ### External
 
-External evaluation uses additional data that was not provided in clustering to evaluate the accuracy of the results. Often this means providing "ground truth" examples that some human made, often referred to as benchmarks. The big flaw of external evaluation is that the data may contain anomalies not documented in a ground truth case. Given an anomaly, all the evaluation is left to do is guess. This results in a type 1 error, so at least you'll see that there's a problem, and you can choose to ignore it.
+External evaluation uses additional data that was not provided in clustering to evaluate the accuracy of the results. Often this means providing "ground truth" examples that some human made, referred to as benchmarks. The big flaw of external evaluation is that the data may contain anomalies not documented in a ground truth case. Given an anomaly, all the evaluation is left to do is guess. This results in a type 1 error, so at least you'll see that there's a problem, and you can choose to ignore it.
 
 ### Cluster Tendency <sub>I lied to you again!</sub>
 
