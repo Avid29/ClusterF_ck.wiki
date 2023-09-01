@@ -215,6 +215,6 @@ double[] points = new double[] {0, 1, 8, 10, 12, 22, 24};
 KMeansCluster<double, DoubleShape>[] clusters = KM.Cluster<double, DoubleShape>(points, k);
 ```
 
-### I did everything right, but it still sucks.
+## I did everything right, but it still sucks.
 
 Cluster analysis is f_cky like that. Let's give that disappointment a unit. Welcome to ClusterF_ck.Evaluation.
