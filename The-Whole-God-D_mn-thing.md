@@ -218,3 +218,22 @@ KMeansCluster<double, DoubleShape>[] clusters = KM.Cluster<double, DoubleShape>(
 ## I did everything right, but it still sucks.
 
 Cluster analysis is f_cky like that. Let's give that disappointment a unit. Welcome to ClusterF_ck.Evaluation.
+
+## Numerically defining our failure
+
+There are two primary types of cluster evaluation.
+
+- Internal
+- External
+
+### Internal
+
+Internal evaluation uses only the data that was clustered and the resulting clusters to evaluate the damage. Most of these methods come down to scoring well when similarity within clusters is maximized and similarity between clusters is minimized. 
+
+### External
+
+External evaluation uses additional data that was not provided in clustering to evaluate the accuracy of the results. Often this means providing "ground truth" examples that some human made, often referred to as benchmarks. The big flaw of external evaluation is that the data may contain anomalies not documented in a ground truth case. Given an anomaly, all the evaluation is left to do is guess. This results in a type 1 error, so at least you'll see that there's a problem, and you can choose to ignore it.
+
+### Cluster Tendency <sub>I lied to you again!</sub>
+
+If you've been making tweaks and nothing seems to work, it might be time to ask yourself: Does the data even want to be clustered? Some data isn't meant to be clustered. Try asking your data, "Hey there data. I'm interested in clustering you. Are you okay with that?". Your data responds... "Bro, I'm just a set of pseudo-random points you generated for testing purposes. I mean nothing, and you know it. Stop hurting me. Stop hurting you. Stop hurting us". Listen to your data.
