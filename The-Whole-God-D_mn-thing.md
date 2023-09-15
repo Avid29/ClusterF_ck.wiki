@@ -57,7 +57,7 @@ Let's assume we're in Euclidean space. In Euclidean space the centroid can be ca
 The N-dimensional formula:
 
 ```math
-C_{n} = \frac{1}{m} \sum_{i=0}^{m} n_{i}
+C_{n} = \frac{1}{m} \sum_{i=0}^{m} i_{n}
 ```
 
 And an example in layman's terms:
@@ -115,6 +115,23 @@ HSV Cone <br/>
 In HSV, the value of the color red is ![hsv(0°,1,1)](https://placehold.co/15x15/ff0000/ff0000.png) `hsv(0°,1,1)` and the color cyan is ![hsv(180°,1,1)](https://placehold.co/15x15/00ffff/00ffff.png) `hsv(180°,1,1)`. So following the Euclidean centroid formula you get this ![hsv(90°,1,1)](https://placehold.co/15x15/80ff00/80ff00.png) `hsv(90°,1,1)`, which is entirely incorrect. This happens because the hue determines the rotation around the circular top of the cone. If you naively average that value, you'll go around the arc pumping into all kinds of vibrant and irrelevant colors in your quest to find the centroid of two colors.
 
 Instead, the proper centroid would be ![hsv(0°,0,1)](https://placehold.co/15x15/ffffff/ffffff.png) `hsv(0°,0,1)`, which is located between Red and Cyan on the HSV Cone. 
+
+The HSV Centroid Formula:
+
+Hue:
+```math
+C_{H} = \arctan\left( \frac{\frac{1}{m}\sum_{i=0}^{m} i_{S}Sin(i_{H})}{\frac{1}{m}\sum_{i=0}^{m} i_{H}Cos(i_{H})} \right)
+```
+
+Saturation:
+```math
+C_{S} = \sqrt{\left(\frac{1}{m}\sum_{i=0}^{m} i_{S}Sin(i_{H})\right)^{2}+\left(\frac{1}{m}\sum_{i=0}^{m} i_{S}Cos(i_{H})\right)^{2}}
+```
+
+Value:
+```math
+C_{V} = \frac{1}{m}\sum_{i=0}^{m} i_{V}
+```
 
 #### What a pain. Why do I want this?
 
