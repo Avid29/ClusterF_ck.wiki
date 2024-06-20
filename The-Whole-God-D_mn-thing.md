@@ -114,7 +114,7 @@ HSV Cone <br/>
 
 In HSV, the value of the color red is ![hsv(0°,1,1)](https://placehold.co/15x15/ff0000/ff0000.png) `hsv(0°,1,1)` and the color cyan is ![hsv(180°,1,1)](https://placehold.co/15x15/00ffff/00ffff.png) `hsv(180°,1,1)`. So following the Euclidean centroid formula you get this ![hsv(90°,1,1)](https://placehold.co/15x15/80ff00/80ff00.png) `hsv(90°,1,1)`, which is entirely incorrect. This happens because the hue determines the rotation around the circular top of the cone. If you naively average that value, you'll go around the arc pumping into all kinds of vibrant and irrelevant colors in your quest to find the centroid of two colors.
 
-Instead, the proper centroid would be ![hsv(0°,0,1)](https://placehold.co/15x15/ffffff/ffffff.png) `hsv(0°,0,1)`, which is located between Red and Cyan on the HSV Cone. 
+Instead, if you use a polar coordinate distance formula over the Hue and Saturation channels, and take the average of the values, you get the average as depicted visually on the cone. As result, the centroid would be ![hsv(0°,0,1)](https://placehold.co/15x15/ffffff/ffffff.png) `hsv(0°,0,1)`, which is located between Red and Cyan on the HSV Cone.
 
 The HSV Centroid Formula:
 
