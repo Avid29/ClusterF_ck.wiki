@@ -253,4 +253,4 @@ External evaluation uses additional data that was not provided in clustering to 
 
 ### Cluster Tendency <sub>I lied to you again!</sub>
 
-If you've been making tweaks and nothing seems to work, it might be time to ask yourself: Does the data even want to be clustered? Some data isn't meant to be clustered. Try asking your data, "Hey there data. I'm interested in clustering you. Are you okay with that?". Your data responds... "Bro, I'm just a set of pseudo-random points you generated for testing purposes. I mean nothing, and you know it. Stop hurting me. Stop hurting you. Stop hurting us". Listen to your data.
+If you've been making tweaks and nothing seems to work, it might be time to ask yourself: Does the data even want to be clustered? Some data isn't meant to be clustered. Try asking your data, "Hey there, data. I'm interested in clustering you. Are you okay with that?". Your data responds... "Bro, I'm just a set of pseudo-random points you generated for testing purposes. I mean nothing, and you know it. Stop hurting me. Stop hurting you. Stop hurting us". Listen to your data.
