@@ -7,7 +7,7 @@
 | [DBSCAN](DBSCAN)                             | Density Based  |
 | [Connected Components](ConnectedComponents)  | Density Based* |
 
-*Connected Components is available by running DBSCAN where `minPoints = 1`. Connected Components is similar to but not exactly a density based method. [Read More](ConnectedComponents).
+*Connected Components is available by running DBSCAN where `minPoints = 1`. Connected Components is not exactly a density based method. [Read More](ConnectedComponents).
 
 
 ### Known Missing Algorithms
