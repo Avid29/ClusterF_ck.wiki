@@ -40,7 +40,7 @@ Here the numbers `{0,1,2,3,4,5,6,7,8,9}` have formed the clusters `{{0,1,2},{3,4
 
 ### Hierarchical
 
-Hierarchical clustering creates a hierarchy where the bottom levels are smaller and likely more dense clusters, then those layers build to the top until there's likely a layer containing all clusters below. This can be used to reduce the ABSF, because you can use the cluster above or below the current layer of hierarchy if the clusters in that layer are more similar than other high-level clusters. The word "similar" is carrying a lot of weight here, but it will be described in greater detail when get to cluster evaluation.
+Hierarchical clustering creates a hierarchy where the bottom levels are smaller and likely more dense clusters, then those layers build to the top until there's likely a layer containing all clusters below. This can be used to reduce the ABSF, because you can use the cluster above or below the current layer of hierarchy if the clusters in that layer are more similar than other high-level clusters. The word "similar" is carrying a lot of weight here, but it will be described in greater detail when we get to cluster evaluation.
 
 ### Distribution Based Clustering <sub>(The 5th one that I lied to you about)</sub>
 
