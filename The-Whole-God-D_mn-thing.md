@@ -31,7 +31,7 @@ Density based clustering determines clusters based on the density of points in a
 
 ### Grid Based
 
-Grid based clustering has the most easily defined bounds, but also suffers the most from the Arbitrary Bullsh_t factor (ABSF). Grid based clustering depends on splitting the points into cells following a grid pattern. Here's a 1D example:
+Grid based clustering has the most easily defined bounds, but also suffers the most from the Arbitrary Bullsh_t Factor (ABSF). Grid based clustering depends on splitting the points into cells following a grid pattern. Here's a 1D example:
 ```
 0 1 2|3 4 5|6 7 8|9
 ```
