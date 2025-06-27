@@ -137,7 +137,7 @@ C_{V} = \frac{1}{m}\sum_{i=0}^{m} i_{V}
 
 Sometimes the most accurate results do not lie in Euclidean space.
 
-For example, in this case, HSV is more accurate than RGB! In RGB, Red is ![rgb(255,0,0)](https://placehold.co/15x15/ff0000/ff0000.png) `rgb(255,0,0)` and Cyan is ![rgb(0,255,255)](https://placehold.co/15x15/00ffff/00ffff.png) `rgb(0,255,255)`. Therefore their centroid is ![rgb(128,128,128)](https://placehold.co/15x15/808080/808080.png) `rgb(128,128,128)`, which is missing that both Red and Cyan are bright colors and share a value. In HSV however, their average is white ![rgb(255,255,255)](https://placehold.co/15x15/ffffff/ffffff.png).
+For example, in this case, HSV is more accurate than RGB! In RGB, Red is ![rgb(255,0,0)](https://placehold.co/15x15/ff0000/ff0000.png) `rgb(255,0,0)` and Cyan is ![rgb(0,255,255)](https://placehold.co/15x15/00ffff/00ffff.png) `rgb(0,255,255)`. Therefore their centroid is ![rgb(128,128,128)](https://placehold.co/15x15/808080/808080.png) `rgb(128,128,128)`, which is missing that both Red and Cyan are bright colors and share a value. In HSV however, their average is white ![rgb(255,255,255)](https://placehold.co/15x15/ffffff/ffffff.png) `rgb(255,255,255)`.
 
 ### Metric Space
 
