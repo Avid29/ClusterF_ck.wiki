@@ -27,7 +27,7 @@ Points grouped by a centroid-based clustering algorithm are a similar distance f
 
 ### Density Based
 
-Density based clustering determines clusters based on the density of points in a region. The big flaw of density-based methods is that they expect some clear drop in density to define the end of a cluster. One situation does not allow is overlapping clustering (and yes those do exist, unfortunately). Density based clustering can also result in extremely abstract looking shapes. Therefore, the bounds of these clusters are often hard to define, especially compared to the convex polygons or Voronoi diagrams of centroid based.
+Density based clustering determines clusters based on the density of points in a region. The big flaw of density-based methods is that they expect some clear drop in density to define the end of a cluster. One situation this does not allow for is overlapping clustering (and yes those do exist, unfortunately). Density based clustering can also result in extremely abstract looking shapes. Therefore, the bounds of these clusters are often hard to define, especially compared to the convex polygons or Voronoi diagrams of centroid based.
 
 ### Grid Based
 
