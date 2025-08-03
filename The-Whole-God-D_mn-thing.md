@@ -23,7 +23,7 @@ Clustering Algorithms generally fit into these categories and which category an 
 
 ### Centroid Based
 
-Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid. The resulting clusters form a Voronoi diagram, which looks pretty cool unless you have trypophobia. In other words, the clusters form a puzzle of convex polygons, which means the bounds of a cluster can be easily defined. There's a big problem though. Centroid based clusters will always be convex polygons, even if the data says otherwise. This is bad.
+Points grouped by a centroid-based clustering algorithm are a similar distance from their cluster's centroid. The resulting clusters form a Voronoi diagram, which looks pretty cool unless you have trypophobia. In other words, the clusters form a puzzle of convex polygons, which means the bounds of a cluster can be easily defined. There's a big problem though. Clusters formed using centroid based analysis will always be convex polygons, even if the data says otherwise. This is bad.
 
 ### Density Based
 
